@@ -58,8 +58,7 @@ img {
 
 body {
   width: 1920px;
-  height: 3961px;
-  font-family: sans-serif;
+  font-family: 'Montserrat', sans-serif;
   background: #FFFFFF;
 
 }
@@ -68,13 +67,6 @@ body {
   margin: 0;
   padding: 0;
   list-style: none;
-}
-
-.btn resel {
-  padding: 0;
-  border: none;
-  background-color: transparent;
-  cursor: pointer;
 }
 
 .flex {
@@ -114,17 +106,17 @@ body {
 }
 
 .header-search-img:hover path {
-  transition: all .2 ease;
+  transition: all .2s ease;
   stroke: #FF9900;
 }
 
 .header-search-img:hover rect {
-  transition: all .2 ease;
+  transition: all .2s ease;
   fill: #FF9900;
 }
 
 .header-search-img:focus svg {
-  transition: all .2 ease;
+  transition: all .2s ease;
   outline: 2px solid #FF9900;
   outline-offset: 5px;
 }
@@ -280,7 +272,6 @@ body {
 .btn-2:focus-visible {
   color: #FFFFFF;
   background: #FF9900;
-  ;
   border-radius: 16px;
 }
 
@@ -338,7 +329,6 @@ body {
 
 .btn-black:active {
   background: #000000;
-  ;
   border-radius: 16px;
   color: #FFFFFF;
 }
@@ -347,7 +337,7 @@ body {
   background-image: url(../img/hero.jpg);
   background-repeat: no-repeat;
   height: 616px;
-  width: 1755x;
+  width: 1755px;
   border-radius: 32px;
 }
 
@@ -836,11 +826,6 @@ button {
 
 }
 
-.input-form::after {
-  content: "";
-  position: absolute;
-}
-
 .input-form:focus-visible {
   color: #CACACA;
   background: #666666;
@@ -868,11 +853,6 @@ button {
   padding-left: 24px;
   padding-top: 14px;
   border-radius: 16px;
-}
-
-.input-form-2::after {
-  content: "";
-  position: absolute;
 }
 
 .input-form-2:focus-visible {
